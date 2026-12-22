@@ -1,0 +1,21 @@
+{
+  "name": "SIM-GUGUS 073",
+  "short_name": "Gugus 073",
+  "description": "Sistem Informasi Manajemen dan Kegiatan Gugus 073 Sepatan Timur",
+  "lang": "id",
+  "id": "./",
+  "start_url": "./#/ringkasan",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0B1240",
+  "theme_color": "#0B1240",
+  "icons": [
+    { "src": "aset/ikon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "aset/ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "aset/ikon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Isi Presensi", "url": "./#/hadir", "icons": [{ "src": "aset/ikon-192.png", "sizes": "192x192" }] },
+    { "name": "Kegiatan", "url": "./#/kegiatan", "icons": [{ "src": "aset/ikon-192.png", "sizes": "192x192" }] }
+  ]
+}
